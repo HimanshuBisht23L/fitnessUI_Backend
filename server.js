@@ -39,7 +39,7 @@ import { GetCompletedDays } from './controller/GetCompletedDays.js';
 dayjs.extend(utc);
 dayjs.extend(timezone);
 
-const originURL = ["http://localhost:5173"]
+const originURL = ["https://fitnessuiapp.pages.dev"]
 
 const app = express();
 app.use(cors({
