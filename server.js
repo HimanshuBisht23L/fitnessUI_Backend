@@ -44,6 +44,7 @@ const originURL = ["https://fitnessuiapp.pages.dev"]
 const app = express();
 app.use(cors({
     origin: originURL,
+    methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true
 }));
 app.use(express.json());
